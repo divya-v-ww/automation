@@ -1,0 +1,13 @@
+automationpackage\utils\ConfigReader.class
+automationpackage\tests\SwagLabsTest.class
+automationpackage\utils\ScreenshotUtil.class
+automationpackage\utils\WaitUtil.class
+automationpackage\Pages\CheckoutPage.class
+automationpackage\utils\ExcelUtil.class
+automationpackage\utils\LogUtil.class
+automationpackage\utils\TestLogCollector.class
+automationpackage\Pages\LoginPage.class
+automationpackage\utils\DriverFactory.class
+automationpackage\listeners\TestListener.class
+automationpackage\base\Basetest.class
+automationpackage\Pages\ProductsPage.class

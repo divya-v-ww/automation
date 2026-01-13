@@ -1,0 +1,37 @@
+package automationpackage.Pages;
+
+import org.openqa.selenium.By;
+import org.openqa.selenium.WebDriver;
+
+public class LoginPage {
+
+    private WebDriver driver;
+
+    private By username = By.id("user-name");
+    private By password = By.id("password");
+    private By loginBtn = By.id("login-button");
+    private By errorMsg = By.cssSelector("[data-test='error']");
+
+    public LoginPage(WebDriver driver) {
+        this.driver = driver;
+    }
+
+    // ✅ NO ARGUMENT METHOD
+    public void openApplication() {
+        driver.get("https://www.saucedemo.com/");
+    }
+
+    public void login(String user, String pass) {
+        driver.findElement(username).sendKeys(user);
+        driver.findElement(password).sendKeys(pass);
+        driver.findElement(loginBtn).click();
+    }
+
+    public boolean isLoginErrorDisplayed() {
+        return driver.findElements(errorMsg).size() > 0;
+    }
+
+    public String getLoginErrorMessage() {
+        return driver.findElement(errorMsg).getText();
+    }
+}
